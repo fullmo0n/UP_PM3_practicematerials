@@ -1,0 +1,22 @@
+# Временные файлы ОС и редакторов
+Thumbs.db
+.DS_Store
+*.tmp
+*.bak
+*.swp
+.vscode/
+.idea/
+
+# Локальные настройки и секреты
+.env
+.env.*
+!.env.example
+*.key
+*.pem
+secrets/
+credentials/
+
+# Временные результаты
+dist/
+build/
+.cache/
